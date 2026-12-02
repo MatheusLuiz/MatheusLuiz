@@ -118,9 +118,6 @@ Estudos, experimentos e outras soluções que venho construindo.
 </table>
 
 <br>
-
-### ESTATÍSTICAS
-
 <br>
 
 <div align="center">
