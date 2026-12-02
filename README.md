@@ -121,11 +121,6 @@ Estudos, experimentos e outras soluções que venho construindo.
 
 ### ESTATÍSTICAS
 
-<p align="center">
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=MatheusLuiz&show_icons=true&count_private=true&hide_border=true&title_color=F2C94C&icon_color=F2C94C&text_color=E8DFC0&bg_color=0D1117" alt="Estatísticas do GitHub de Matheus Luiz" height="150" />
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=MatheusLuiz&layout=compact&hide_border=true&title_color=F2C94C&text_color=E8DFC0&bg_color=0D1117" alt="Linguagens mais usadas" height="150" />
-</p>
-
 <br>
 
 <div align="center">
