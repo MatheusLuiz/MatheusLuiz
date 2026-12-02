@@ -136,10 +136,6 @@ Estudos, experimentos e outras soluções que venho construindo.
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/matheus-felicori-/">
-  <img src="https://img.shields.io/badge/VAMOS_CONECTAR-%E2%86%97-F2C94C?style=for-the-badge&labelColor=2A2108" alt="Conecte-se comigo no LinkedIn" />
-</a>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2A2108,100:F2C94C&height=100&section=footer" alt="" />
 
 </div>
