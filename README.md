@@ -22,7 +22,7 @@
 
 <br>
 
-### 01 / SOBRE MIM
+### SOBRE MIM
 
 Sou **Desenvolvedor Full Stack** com experiência em aplicações web, APIs e soluções corporativas. Atualmente foco em **JavaScript, TypeScript, Node.js, Next.js, React e MySQL**, atuando no frontend e no backend, integração de APIs e persistência de dados.
 
@@ -34,7 +34,7 @@ Sou formado em **Análise e Desenvolvimento de Sistemas**, com **pós-graduaçã
 
 <br>
 
-### 02 / TECNOLOGIAS
+### TECNOLOGIAS
 
 <div align="center">
 
@@ -64,7 +64,7 @@ Sou formado em **Análise e Desenvolvimento de Sistemas**, com **pós-graduaçã
 
 <br>
 
-### 03 / PROJETOS EM DESTAQUE
+### PROJETOS EM DESTAQUE
 
 <table>
 <tr>
@@ -119,7 +119,7 @@ Estudos, experimentos e outras soluções que venho construindo.
 
 <br>
 
-### 04 / ESTATÍSTICAS
+### ESTATÍSTICAS
 
 <p align="center">
   <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=MatheusLuiz&show_icons=true&count_private=true&hide_border=true&title_color=F2C94C&icon_color=F2C94C&text_color=E8DFC0&bg_color=0D1117" alt="Estatísticas do GitHub de Matheus Luiz" height="150" />
